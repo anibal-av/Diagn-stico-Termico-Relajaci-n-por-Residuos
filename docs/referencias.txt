@@ -1,0 +1,7 @@
+Burden, R. L., Faires, J. D., & Burden, A. M. (2017). Análisis numérico (10.ª ed.). Cengage Learning.
+
+Chapra, S. C., & Canale, R. P. (2021). Métodos numéricos para ingenieros (8.ª ed.). McGraw-Hill Education.
+
+Mathews, J. H., & Fink, K. D. (2000). Métodos numéricos con MATLAB (3.ª ed.). Prentice Hall.
+
+Southwell, R. V. (1940). Relaxation Methods in Engineering Science: A Treatise on Approximate Computation. Oxford University Press.
